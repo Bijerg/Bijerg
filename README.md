@@ -1,6 +1,6 @@
 # Olá, eu sou Leonardo 👋
 
-🎯 Estudante e entusiasta de Segurança da Informação com foco em Pentest, Red Team e Offensive Security.
+🎯 Pós-graduado em Cibersegurança, foco em Pentest, Red Team e Offensive Security.
 
 Atualmente desenvolvendo projetos práticos, relatórios técnicos e automações voltadas para Cybersecurity.
 
