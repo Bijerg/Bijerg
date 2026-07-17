@@ -6,12 +6,6 @@ Atualmente desenvolvendo projetos práticos, relatórios técnicos e automaçõe
 
 ---
 
-## 🔥 TryHackMe
-
-[![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/Bijerg.png?v=2)](https://tryhackme.com/p/Bijerg)
-
----
-
 ## 🛠️ Tecnologias e Ferramentas
 
 ![Linux](https://img.shields.io/badge/Linux-000?style=for-the-badge\&logo=linux)
